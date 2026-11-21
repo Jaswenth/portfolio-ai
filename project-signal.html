@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Project Signal: a 2D Mars rover game proposal about possible microbial life, unreliable AI perception, and the evidence behind a discovery. By Jaswenth Sivaraman.">
+  <meta name="description" content="Project Signal: the three-week process behind a 2D Mars rover game about possible microbial life, unreliable signals, and a rival mission. By Jaswenth Sivaraman.">
   <meta name="theme-color" content="#f8f8f8">
-  <title>Project Signal — Game Proposal · Jaswenth Sivaraman</title>
+  <title>Project Signal — Game Process · Jaswenth Sivaraman</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/funnel-display-400.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="signal.css">
+  <link rel="stylesheet" href="signal.css?v=20261120-3">
+  <script src="signal-tabs.js?v=20261120-3" defer></script>
 </head>
 <body class="detail-page signal-page">
 <div class="site-shell">
@@ -20,12 +21,23 @@
   </header>
   <main id="main">
   <div class="project-page">
-    <div class="project-topline"><a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to projects</a><span class="signal-status">Week 02 · Prototype available</span></div>
+    <div class="project-topline"><a class="back-link" href="index.html#projects"><span aria-hidden="true">←</span> Back to projects</a><span class="signal-status">Week 03 · Refined game live</span></div>
     <section class="project-heading" aria-labelledby="signal-title">
       <div><p class="eyebrow">Hallucination / A 2D web game proposal</p><h1 id="signal-title">Project Signal<span class="title-dot">.</span></h1></div>
       <p class="project-introduction">Find the evidence.<br>Question the signal.<br>A rover searching for life, and an AI that starts seeing what it hopes to find.</p>
     </section>
-    <div class="signal-play-callout"><div><p class="signal-kicker">Week 02 / Playable prototype</p><p>Take the wheel. Three missions across Mars.</p><small>Collect three samples → recover two storage units and a toolkit → collect five samples.</small></div><a class="signal-play-button" href="play-signal.html"><span class="signal-play-icon" aria-hidden="true">▶</span><span class="signal-play-label">Play Project Signal</span><span class="signal-play-arrow" aria-hidden="true">↗</span></a></div>
+    <div class="signal-play-callout"><div><p class="signal-kicker">Week 03 / Refined game</p><p>Drive. Fly. Bring the evidence home.</p><small>Collect three samples → recover supplies by drone → take the upgraded rover through an electric pursuit.</small></div><a class="signal-play-button" href="play-signal.html"><span class="signal-play-icon" aria-hidden="true">▶</span><span class="signal-play-label">Play Project Signal</span><span class="signal-play-arrow" aria-hidden="true">↗</span></a></div>
+
+    <section class="signal-process" id="process" aria-labelledby="process-title">
+      <div class="signal-process-heading"><div><p class="signal-kicker">Process / Three-week development</p><h2 id="process-title">From proposal<br>to final mission.</h2></div><p>Project Signal developed through research, prototyping, peer feedback, playtesting, and focused revisions. Choose a week to follow the work.</p></div>
+      <div class="signal-tabs" role="tablist" aria-label="Project Signal process weeks">
+        <button type="button" role="tab" id="tab-week-1" aria-controls="week-1" aria-selected="true">Week 1 <span>Proposal</span></button>
+        <button type="button" role="tab" id="tab-week-2" aria-controls="week-2" aria-selected="false" tabindex="-1">Week 2 <span>Prototype</span></button>
+        <button type="button" role="tab" id="tab-week-3" aria-controls="week-3" aria-selected="false" tabindex="-1">Week 3 <span>Refinement</span></button>
+      </div>
+
+      <div class="signal-process-panel" id="week-1" role="tabpanel" aria-labelledby="tab-week-1">
+        <div class="signal-panel-intro"><p class="signal-kicker">Week 01 / Research and proposal</p><h3>Define the hallucination, the world, and the player’s journey.</h3><p>The first week established the Mars sample-return premise, the case studies, the evidence-versus-interpretation theme, and the intended three-stage experience.</p></div>
     <figure class="signal-hero">
       <img src="assets/signal/signal-hero.svg" alt="Original concept illustration: a rover follows waypoints across Mars while a panel contrasts a plain camera observation with an AI reconstruction suggesting colony-like patterns." width="1400" height="800" fetchpriority="high">
       <figcaption><span>Original concept illustration · The gap between an observation and a prediction.</span><span>Jaswenth Sivaraman · 2026</span></figcaption>
@@ -37,7 +49,7 @@
       <div class="signal-section-head"><span class="signal-section-number">01 /</span><h2 id="overview-title">A mission to find life.<br>A reason to look twice.</h2></div>
       <div class="signal-two-col"><p class="signal-lead">Guide a Mars rover through three sampling sites. Decide what is worth collecting—and what the evidence actually says.</p><div><p>Project Signal follows a fictional mission investigating possible microbial life on Mars. As the remote operator, you select waypoints, inspect the rover’s readings, and send findings to Earth.</p><p>Damaged sensor data leaves gaps. The onboard AI fills them with convincing predictions, sometimes turning an ordinary surface into an apparent discovery. Your task is to compare, investigate, and report uncertainty.</p></div></div>
       <div class="signal-emotion" aria-label="Intended emotional progression"><span>Curiosity</span><span aria-hidden="true">→</span><span>Confidence</span><span aria-hidden="true">→</span><span>Doubt</span><span aria-hidden="true">→</span><span>Careful investigation</span></div>
-      <aside class="signal-note"><p><span class="signal-kicker">Current stage</span>The original Week 1 proposal is documented below. The Week 2 prototype follows the updated driving plan: automatic movement, sample delivery, storage recovery, and a final five-sample mission. Personal case-study observations and the critical AI exchange are still being developed.</p></aside>
+      <aside class="signal-note"><p><span class="signal-kicker">Current stage</span>The original Week 1 proposal is documented below. The updated prototype includes rover sample collection, a drone recovery route with a rival mission, and an upgraded rover’s final five-sample delivery under electric attack. Personal case-study observations and the critical AI exchange are still being developed.</p></aside>
     </section>
 
     <section class="signal-section" id="references" aria-labelledby="references-title">
@@ -114,6 +126,41 @@
       <div class="signal-scope" aria-label="Proposed prototype scope"><span>One small map</span><span>Three investigation sites</span><span>One sample log</span><span>One report system</span><span>Authored hallucinations</span></div>
       <aside class="signal-note"><p><span class="signal-kicker">Before the Week 1 submission</span>Complete the personal game observations, five-event analysis, two evidenced AI-analysis gaps, selected exchange, my own conclusion, and credited style/sound references. This page currently presents the working brief; it is not yet the completed research submission.</p></aside>
       <div class="signal-next"><p>Prepared for the <a class="signal-source" style="font-size:inherit;margin:0" href="https://unibiubiu.github.io/videos-and-reading/hallucination-web-game/" target="_blank" rel="noopener noreferrer">Hallucination · Week 1 assignment</a>. The proposal will develop here as the research progresses.</p><a class="text-link" href="assets/signal/project-signal-brief.md" download>Download the full brief <span aria-hidden="true">↓</span></a></div>
+    </section>
+      </div>
+
+      <div class="signal-process-panel" id="week-2" role="tabpanel" aria-labelledby="tab-week-2" hidden>
+        <div class="signal-panel-intro"><p class="signal-kicker">Week 02 / Playable prototype</p><h3>Turn one auto-moving vehicle into three connected missions.</h3><p>The prototype translated the proposal into a lightweight Canvas game. The player steers an automatically moving rover or drone, avoids hazards, collects mission cargo, and delivers it to the Earth service station.</p></div>
+        <div class="signal-build-grid">
+          <article><span>01</span><p class="signal-kicker">First contact</p><h3>Collect three samples.</h3><p>Guide the rover through a fixed Martian basin. Samples collect on contact; rocks and unstable sand cost one of five lives.</p></article>
+          <article><span>02</span><p class="signal-kicker">Recovery flight</p><h3>Recover the storage update.</h3><p>Pilot a drone down a long corridor, land to retrieve two storage units and one toolkit, then deliver all three.</p></article>
+          <article><span>03</span><p class="signal-kicker">The final run</p><h3>Bring back five samples.</h3><p>Drive the faster MK II rover through the longest route, collect five samples, and return safely to the service station.</p></article>
+        </div>
+        <section class="signal-process-block" aria-labelledby="week2-loop-title"><div><p class="signal-kicker">Main interaction</p><h3 id="week2-loop-title">Keep moving. Make one clear decision at a time.</h3></div><div class="signal-loop" aria-label="Week 2 interaction loop"><span>Auto move</span><b aria-hidden="true">→</b><span>Steer or brake</span><b aria-hidden="true">→</b><span>Collect</span><b aria-hidden="true">→</b><span>Deliver</span></div></section>
+        <div class="signal-two-col signal-week-copy"><div><h3>Controls and feedback</h3><p>Left and Right or A and D steer. Down or S brakes the rover or hovers the drone. Enter lands, takes off, or delivers cargo. The HUD reports lives, cargo, mission time, hazards, and the route map.</p></div><div><h3>Prototype boundaries</h3><p>The game uses procedural Canvas drawings and a reusable Mars texture to stay lightweight in the browser. Five lives and current-level retry keep failure understandable. Desktop and touch controls share the same core actions.</p></div></div>
+        <div class="signal-process-cta"><p><span class="signal-kicker">Week 02 outcome</span>A complete three-level route with a beginning, escalating missions, and an ending.</p><a class="text-link" href="play-signal.html">Play the current version <span aria-hidden="true">↗</span></a></div>
+      </div>
+
+      <div class="signal-process-panel" id="week-3" role="tabpanel" aria-labelledby="tab-week-3" hidden>
+        <div class="signal-panel-intro"><p class="signal-kicker">Week 03 / Test, refine, publish</p><h3>Use feedback to increase tension, clarify the story, and make completion fair.</h3><p>Peer feedback asked for a stronger opponent, less predictable hazards, a more dramatic final level, and a cliffhanger. The Week 2 prototype became a three-part mission with distinct vehicles, rival attacks, recovery opportunities, and an illustrated narrative.</p></div>
+        <div class="signal-feedback-grid">
+          <article><p class="signal-kicker">Feedback → Rival mission</p><h3>An opponent now interrupts the research.</h3><p>A hostile drone joins Level 2 after 15 seconds. Telegraph lines announce its shots, and rock pillars become both obstacles and cover.</p></article>
+          <article><p class="signal-kicker">Feedback → Uncertain terrain</p><h3>Not every signal is safe.</h3><p>Flickering sample-like signals sit above pulling sand, while real samples stay steady. Rocks, sand, and route edges demand quick steering decisions.</p></article>
+          <article><p class="signal-kicker">Feedback → Final pressure</p><h3>The upgraded rover faces an electric hunter.</h3><p>Level 3 adds marked electric strike rings, faster driving, more terrain hazards, and three one-time heart zones that can restore a life.</p></article>
+          <article><p class="signal-kicker">Feedback → Cliffhanger</p><h3>The sample mission finds more than expected.</h3><p>After the final delivery, Earth watches Signal discover a small humanoid figure on Mars. The story ends with one “To be continued…” and returns here.</p></article>
+        </div>
+        <section class="signal-process-block signal-refinement-block" aria-labelledby="week3-changes-title"><div><p class="signal-kicker">Changes from Week 02</p><h3 id="week3-changes-title">The complete refinement pass.</h3></div><div class="signal-change-list">
+          <article><strong>Story and pacing</strong><p>Seventeen illustrated cards introduce the mission, connect Levels 1–3, and reveal the ending. Each sequence appears once per page load and can be skipped.</p></article>
+          <article><strong>Level 1 balance</strong><p>The rover is 30% faster, with 44 rocks and six pulling sand traps. Three samples still collect automatically and nonfatal hits retain cargo.</p></article>
+          <article><strong>Level 2 identity</strong><p>The drone recovers two storage units and one toolkit on a roughly 1:30 route. The rival arrives at 15 seconds; bullet bursts grow to four from 1:30.</p></article>
+          <article><strong>Level 3 challenge</strong><p>The eight-wheel MK II collects five samples at the game’s highest speed. An electric hunter joins after eight seconds; its recharge slows after 1:45.</p></article>
+          <article><strong>Recovery and fairness</strong><p>Three first-pass heart zones restore one life each, pause the hunter while collecting, and close if the player drives past them.</p></article>
+          <article><strong>Interface and access</strong><p>Fullscreen play, Escape-to-pause, persistent level selection, keyboard and touch controls, readable HUD states, and current-level retry support first-time players.</p></article>
+        </div></section>
+        <figure class="signal-story-progress"><div><img src="game/assets/stories/story-0-card-01.webp" alt="Scientists on Earth watch the Project Signal launch." loading="lazy"><span>Opening</span></div><div><img src="game/assets/stories/story-1-card-05.webp" alt="A rival drone mission is detected on Mars." loading="lazy"><span>Rival mission</span></div><div><img src="game/assets/stories/story-2-card-01.webp" alt="Signal returns as the upgraded MK II rover." loading="lazy"><span>Final run</span></div><div><img src="game/assets/stories/story-3-card-05.webp" alt="Signal encounters a small humanoid figure at the Mars station." loading="lazy"><span>New beginning</span></div><figcaption>Selected cards from the final illustrated story sequence.</figcaption></figure>
+        <aside class="signal-note"><p><span class="signal-kicker">Final verification</span>Thirty-five automated checks cover all three missions, hazards, attack timings, heart recovery, retry behavior, and the 17-card story flow. The current page and game were also reviewed at 1400 × 1000 and 390 × 844.</p></aside>
+        <div class="signal-process-cta"><p><span class="signal-kicker">Week 03 outcome</span>A complete, published browser game that returns to this process after its final cliffhanger.</p><a class="text-link" href="play-signal.html">Start the final mission <span aria-hidden="true">↗</span></a></div>
+      </div>
     </section>
     <div class="project-end"><p>Keep exploring.</p><a href="index.html#projects">Back to projects <span aria-hidden="true">↗</span></a></div>
   </div>
