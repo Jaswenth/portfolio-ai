@@ -16,7 +16,7 @@ if (skillsBoard && skillsLayer && skillsClear && skillsStatus) {
     { name: 'JavaScript', file: 'javascript.png' },
     { name: 'Zoom', file: 'zoom.png' },
     { name: 'Slack', file: 'slack.png' },
-    { name: 'Claude', file: 'claude.png' }
+    { name: 'AI', file: 'ai.png' }
   ];
   const limit = 40;
   let deck = [];

@@ -46,5 +46,24 @@
 .skills-clear:hover:not(:disabled){background:#edf4df}.skills-clear:disabled{color:#92928b;cursor:default;opacity:.6}.skills-clear:focus-visible{outline:3px solid #4d721a;outline-offset:1px}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 @keyframes sticker-appear{from{opacity:0;transform:translate(-50%,-50%) rotate(var(--sticker-angle)) scale(.8)}to{opacity:1;transform:translate(-50%,-50%) rotate(var(--sticker-angle)) scale(1)}}
+
+/* Final project feature follows the composition in the supplied Figma frame. */
+.site-header nav{align-items:center}
+.site-header nav .final-nav-link{padding:10px 17px;border:1px solid #89bb28;border-radius:999px;background:var(--lime);color:#1b2608;font-weight:500;white-space:nowrap;animation:final-project-pulse 3.2s ease-in-out infinite}
+.site-header nav .final-nav-link:hover{background:#b8e252;color:#111;animation-play-state:paused}
+.site-header nav .final-nav-link:focus-visible{animation-play-state:paused}
+@keyframes final-project-pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(162,213,54,.1)}50%{opacity:.68;box-shadow:0 0 0 8px rgba(162,213,54,.18)}}
+.final-project-feature{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:390px;max-width:1120px;margin:80px auto 0;padding:50px 36px;text-align:center;overflow:hidden;border-radius:18px;background:#fff url('assets/final-project-background.png') center/100% 100% no-repeat}
+.final-project-feature>*{position:relative;z-index:1}
+.final-project-mark{width:45px;height:43px;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:3px;margin-bottom:18px;color:#a2d536}
+.final-project-mark span{background:currentColor}.final-project-mark span:nth-child(1){border-radius:50% 50% 4px 50%}.final-project-mark span:nth-child(2){border-radius:50% 50% 50% 4px}.final-project-mark span:nth-child(3){border-radius:50% 4px 50% 50%;transform:rotate(-20deg)}.final-project-mark span:nth-child(4){border-radius:4px 50% 50% 50%;transform:rotate(20deg)}
+.final-project-kicker,.final-project-feature h2{font-size:clamp(22px,2.3vw,30px);line-height:1.14;letter-spacing:-.035em}
+.final-project-feature h2{font-weight:500}
+.final-project-description{max-width:520px;margin:17px auto 20px;font-size:clamp(16px,1.5vw,20px);line-height:1.3;color:#526227}
+.final-project-view{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-width:90px;min-height:42px;padding:8px 17px;background:#a2d536;color:#111;font-size:16px;font-weight:500;border-radius:5px;transition:background .2s ease,transform .2s ease}
+.final-project-view:hover{background:#b8e252;transform:translateY(-2px)}
+@media(max-width:1200px){.final-project-feature{margin-left:40px;margin-right:40px}}
+@media(max-width:700px){.site-header{flex-wrap:wrap;gap:14px}.site-header nav{width:100%;justify-content:space-between;gap:10px}.site-header nav a{padding:9px 0}.site-header nav .final-nav-link{padding:9px 13px}.final-project-feature{min-height:370px;margin:44px 24px 0;padding:42px 25px;border-radius:12px;background-size:170% 100%}.final-project-description{max-width:290px}.final-project-mark{width:38px;height:36px}}
+@media(prefers-reduced-motion:reduce){.site-header nav .final-nav-link{animation:none}.final-project-view{transition:none}}
 @media(max-width:700px){.skills-heading{left:18px;right:85px;top:18px}.skills-heading h2{font-size:20px}.skills-heading p{font-size:12px;margin-top:6px}.skills-clear{right:9px;top:9px;min-width:64px;font-size:12px;gap:6px}.skill-sticker{width:78px}}
 @media(prefers-reduced-motion:reduce){.skill-sticker{animation:none}}
